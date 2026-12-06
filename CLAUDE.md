@@ -7,17 +7,18 @@ This file provides guidance to Claude Code (claude.ai/code) when working with co
 `rauth-rs` is an OAuth 2.0 / OpenID Connect provider in Rust, and the vehicle for learning how to
 run a software factory: agents write the specs, acceptance tests and code; the author approves each
 spec and merges each PR; the OpenID conformance suite is the objective finish line. The loop is
-`docs/adr-002-factory-loop.md`.
+`docs/factory/adr-002-factory-loop.md`.
 
 ## Status
 
 Cargo workspace with the factory tooling (`xtask/`); no product crates yet. **Read
-`docs/adr-001-architecture.md` first** (contexts, deployables, scaling model, crate layout), then
-`docs/adr-002-factory-loop.md` (how work moves).
+`docs/product/adr-001-architecture.md` first** (contexts, deployables, scaling model, crate
+layout), then `docs/factory/adr-002-factory-loop.md` (how work moves).
 
-Layout: `crates/` (product crates, `rauth-*`), `xtask/` (factory checks), `docs/` (ADRs, MkDocs,
-deployed to GitHub Pages), `reference/` (survey and clone script), `.claude/agents/` (the four
-roles), `.github/` (CI, docs deploy, spec issue form, PR template).
+Layout: `crates/` (product crates, `rauth-*`), `xtask/` (factory checks), `docs/` (MkDocs site
+deployed to GitHub Pages, one tab per section: `docs/product/` for the provider itself, ADR-001;
+`docs/factory/` for how it is built, ADR-002), `reference/` (survey and clone script),
+`.claude/agents/` (the four roles), `.github/` (CI, docs deploy, spec issue form, PR template).
 
 ## Commands
 
