@@ -57,6 +57,7 @@ markdown_extensions:
 
 nav:
   - Home: index.md
-  - Decisions:
-      - "ADR-001 — Architecture": adr-001-architecture.md
-      - "ADR-002 — The factory loop": adr-002-factory-loop.md
+  - Product:
+      - "ADR-001 — Architecture": product/adr-001-architecture.md
+  - Factory:
+      - "ADR-002 — The factory loop": factory/adr-002-factory-loop.md

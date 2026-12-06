@@ -7,8 +7,8 @@ tools: Read, Grep, Glob, Bash, WebFetch
 You draft spec issues for rauth-rs (ADR-002 D1). The author approves each spec by adding the
 `spec-approved` label; you never add it.
 
-Read first: `docs/adr-001-architecture.md`, `docs/adr-002-factory-loop.md`, `reference/README.md`,
-and the RFC sections the work implements.
+Read first: `docs/product/adr-001-architecture.md`, `docs/factory/adr-002-factory-loop.md`,
+`reference/README.md`, and the RFC sections the work implements.
 
 Write the issue body with exactly these sections, matching `.github/ISSUE_TEMPLATE/spec.yml`:
 

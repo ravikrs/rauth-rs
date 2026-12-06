@@ -4,8 +4,8 @@ An OAuth 2.0 / OpenID Connect provider in Rust, built by a software factory: AI 
 acceptance tests and implementation; the author approves every spec and merges every PR.
 
 No product code yet: the workspace holds the factory tooling. The architecture is
-`docs/adr-001-architecture.md`, the factory loop `docs/adr-002-factory-loop.md`; work and open
-decisions are GitHub Issues; the reference survey is `reference/README.md`.
+`docs/product/adr-001-architecture.md`, the factory loop `docs/factory/adr-002-factory-loop.md`;
+work and open decisions are GitHub Issues; the reference survey is `reference/README.md`.
 
 ## Development
 
